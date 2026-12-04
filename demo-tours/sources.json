@@ -1,0 +1,102 @@
+[
+  {
+    "file": "kalemegdan.jpg",
+    "author": "Murat Marangoz",
+    "source": "https://www.pexels.com/photo/kalemegdan-fortress-at-daytime-in-belgrade-serbia-33919723/",
+    "license": "https://www.pexels.com/license/",
+    "downloadedOn": "2026-12-03",
+    "sha256": "f855fc852d905a487b8cf1f1891d17fb665cf62e43d91800c71e1bfa203d3099",
+    "bytes": 273129,
+    "illustrative": false
+  },
+  {
+    "file": "keramika.jpg",
+    "author": "Aakash Goel",
+    "source": "https://www.pexels.com/photo/close-up-of-artisan-hands-crafting-pottery-on-wheel-30147980/",
+    "license": "https://www.pexels.com/license/",
+    "downloadedOn": "2026-12-03",
+    "sha256": "2599af7f33465b0fcd8c4387636521cf0f5c326c3bb1621b66b483c33df16120",
+    "bytes": 207238,
+    "illustrative": true
+  },
+  {
+    "file": "petrovaradin.jpg",
+    "author": "Necip Duman",
+    "source": "https://www.pexels.com/photo/iconic-petrovaradin-fortress-clock-tower-in-serbia-36964791/",
+    "license": "https://www.pexels.com/license/",
+    "downloadedOn": "2026-12-03",
+    "sha256": "97d597dd3bc8e682fed783060d8be84781be1d1638d62ae8d1a58da7d72860a8",
+    "bytes": 287501,
+    "illustrative": false
+  },
+  {
+    "file": "novi-sad.jpg",
+    "author": "Dorde Drazic",
+    "source": "https://www.pexels.com/photo/old-town-in-novi-sad-17789374/",
+    "license": "https://www.pexels.com/license/",
+    "downloadedOn": "2026-12-03",
+    "sha256": "d4e28ab3d192291cdf65d04b380979002a15681f1b0e4d7123e29483015c728e",
+    "bytes": 359685,
+    "illustrative": false
+  },
+  {
+    "file": "tara.jpg",
+    "author": "Nadia Vasil’eva",
+    "source": "https://www.pexels.com/photo/zaovine-lake-on-tara-mountain-24601703/",
+    "license": "https://www.pexels.com/license/",
+    "downloadedOn": "2026-12-03",
+    "sha256": "e991042e99e9e7b440f1272d849a42e01f6210e9a11731405e1ffa7eb351744b",
+    "bytes": 238209,
+    "illustrative": false
+  },
+  {
+    "file": "ovcar-kablar.jpg",
+    "author": "Goran Kostic",
+    "source": "https://www.pexels.com/photo/aerial-view-of-ovcar-kablar-gorge-in-serbia-13405222/",
+    "license": "https://www.pexels.com/license/",
+    "downloadedOn": "2026-12-03",
+    "sha256": "357ba7babe0106ce2a23fedfeb47d7f584c93740e49b10ba1dbb40855702fafe",
+    "bytes": 366050,
+    "illustrative": false
+  },
+  {
+    "file": "divcibare.jpg",
+    "author": "Boris Hamer",
+    "source": "https://www.pexels.com/photo/mountains-and-valleys-in-serbia-18683961/",
+    "license": "https://www.pexels.com/license/",
+    "downloadedOn": "2026-12-03",
+    "sha256": "ed73252f13d75c5d2396552b6ba72a68a7897291dff9e407881ebd9a740358b7",
+    "bytes": 348743,
+    "illustrative": false
+  },
+  {
+    "file": "golubac.jpg",
+    "author": "Radovan Brnelic",
+    "source": "https://www.pexels.com/photo/medieval-tower-on-calm-serbian-waterscape-30975086/",
+    "license": "https://www.pexels.com/license/",
+    "downloadedOn": "2026-12-03",
+    "sha256": "be224ee21d9ca6003ae4278c9c3816478c7ed44526eea17ef36308106a0b98f9",
+    "bytes": 182503,
+    "illustrative": false
+  },
+  {
+    "file": "zlakusa.jpg",
+    "author": "Vansh Sharma",
+    "source": "https://www.pexels.com/photo/hands-of-a-person-shaping-a-clay-pot-11216466/",
+    "license": "https://www.pexels.com/license/",
+    "downloadedOn": "2026-12-03",
+    "sha256": "2448155ae9cc6bd75c0e6a505f71bc2b6f480ac9f12d27c85efdaf98816b7205",
+    "bytes": 649821,
+    "illustrative": true
+  },
+  {
+    "file": "zlatibor.jpg",
+    "author": "Miljan Rašević",
+    "source": "https://www.pexels.com/photo/cable-car-on-hill-in-serbia-25515673/",
+    "license": "https://www.pexels.com/license/",
+    "downloadedOn": "2026-12-03",
+    "sha256": "3af66ffb7d0e442ba9c7982837e9683b1b6041b9dcf9e28cccdea89a60a3d0ba",
+    "bytes": 1316238,
+    "illustrative": true
+  }
+]
